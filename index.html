@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="img/html.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playwrite+NZ+Guides&display=swap" rel="stylesheet">
+    <title>O que eu aprendi com o curso</title>
+</head>
+<body>
+    <section id="section-top">
+    <div id="header">
+    <img src="img/html.png" alt="HTML5 Logo" width="40" height="40">
+    <h2>Coisas que aprendi com o canal Dave Gray</h2>
+    <h2><a href="img/pag.html">Sobre mim</a></h2>
+    </div>
+    <br>
+
+    <h1 id="h1">
+    <code>&lt;h1&gt;Tudo que aprendi com o vídeo&lt;/h1&gt;</code>
+    </h1>
+
+    <br>
+
+    <h1 id="titulo-listas">Listas <img src="img/clipboard.png" alt="Lista Logo"></h1>
+    
+    
+    <div id="listas">
+        <div id="i-list">
+    <h2>
+        Listas ordenadas e como funcionam
+    </h2>
+    <p>
+        Com a tag &lt<abbr title="Ordered">ol</abbr>&gt podemos fazer listas que se organizam automaticamente com o número de itens:
+    </p>
+        <ol>
+            <li>
+            Item
+            </li>
+            <li>
+            Item
+            </li>
+            <li>
+            Item
+            </li>
+            <li>
+            Item
+            </li>
+            <li>
+            Item
+            </li>
+        </ol>
+        </div>
+
+        <div id="bloco">
+            
+        </div>
+
+        <br>
+        <div id="u-list">
+    <h2>
+        Listas não ordenadas e como funcionam
+    </h2>
+    <p>
+        Com a tag &lt<abbr title="Unordered">ul</abbr>&gt podemos fazer listas que se organizam automaticamente com os itens, porém, sem números:
+    </p>
+        <ul>
+            <li>
+            Item
+            </li>
+            <li>
+            Item
+            </li>
+            <li>
+            Item
+            </li>
+            <li>
+            Item
+            </li>
+            <li>
+            Item
+            </li>
+        </ul>
+        </div>
+        </div>
+        </section>
+        <h1 id="titulo-imagens">Imagens <img src="img/logoimage.png" alt="Logo Image"></h1>
+        <div id="images-div">
+        <h2>Fotos e suas legendas</h2>
+            <figure>
+            <img src="img/londres-img.svg" alt="imagem de Londres" width="600px">
+            <figcaption>
+                <br>
+                <address>Houses of Parliament, Westminster, London SW1A 0AA, United Kingdom</address>
+            </figcaption>
+            </figure>
+            <p>“Ainda estarei lá...”</p>
+            </div>
+            <br>
+            <h1 id="table-h1" style="text-align: center;">Tabela <img src="img/table-icon-21.png" alt="Table logo"></h1>
+            <br>
+            <table id="table-unica">
+                <caption>
+                    Exemplo de tabela
+                </caption>
+                <thead>
+                <tr>
+                <th scope="col">Column 1</th>
+                <th scope="col">Column 2</th>
+                <th scope="col">Column 3</th>
+                <th scope="col">Column 4</th>
+                </tr>
+                </thead>
+                
+                <tbody>
+                    <tr>
+                        <th scope="row">ID 1</th>
+                        <td>Row 1</td>
+                        <td>Row 1.1</td>
+                        <td>Row 1.2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">ID 2</th>
+                        <td>Row 2</td>
+                        <td>Row 2</td>
+                        <td>Row 2</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">ID 3</th>
+                        <td>Row 3</td>
+                        <td>Row 3</td>
+                        <td>Row 3</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">ID 4</th>
+                        <td>Row 4</td>
+                        <td>Row 4</td>
+                        <td>Row 4</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">ID 5</th>
+                        <td>Row 5</td>
+                        <td>Row 5</td>
+                        <td>Row 5</td>
+                    </tr>
+                    </tbody>
+
+                    <tfoot>
+                    <tr>
+                        <th>Informações</th>
+                        <td colspan="3">&nbsp;A tabela tem um pouco de CSS e essas são informações que posso colocar no final para simplesmente preencher todas as colunas existentes com a tag td colspan="3"</td>
+                    </tr>
+                    </tfoot>
+            </table>
+            <br>
+            <h1 id="forms">Formulários <img src="img/logoform.png" alt="Logo Form"></h1>
+            <article id="contact">
+                <form method="get">
+                    <label for="id-1">Formulário (Genérico):</label>
+                    <input type="text" placeholder="Exemplo de placeholder">
+                </form>
+                <form method="get">
+                    <label for="id-2">Formulário (Senha):</label>
+                    <input type="password" placeholder="Seu Segredo">
+                </form>
+                <form method="get">
+                    <label for="phone">Formulário (Telefone):</label>
+                    <input type="tel" name="phone" id="phone" placeholder="11-22222-3333" pattern="[0-9]{2}-[0,9]{5}-[0,9]{4}" required>
+                </form>
+                <form method="get">
+                    <label for="decade">Formulário (Décadas):</label>
+                    <input type="number" name="decade" id="decade" min="1900" max="2010" step="10" value="2006" required>
+                </form>
+                <form method="get">
+                    <label for="copa">Formulário (Copa do Mundo Favorita):</label>
+                    <select name="copa" id="copa">
+                        <option value="copa1">Copa 1994</option>
+                        <option value="copa2">Copa 2006</option>
+                        <option value="copa3">Copa 2012</option>
+                        <option value="copa4">Copa 2018</option>
+                        <option value="copa5">Copa 2022</option>
+                        <option value="copa6">Copa 2026</option>
+                        <option value="outra">Outra</option>
+                    </select>
+                </form>
+            </article>
+            <ul>
+        <br><br>
+        <li>
+            Código HTML impresso
+        </li>
+        <li>
+            Less than e Greater than
+        </li>
+        <li>
+            Ícone do site
+        </li>
+        <li>
+            <a href="pag.html">Âncora para outra página HTML</a>
+        </li>
+        <li>
+            <a href="https://www.myretrotvs.com/" target="_blank">Âncora para outro site com target blank (Esse site é muito bom)</a>
+        </li>
+        <li>
+            <abbr title="Abreviações">Abbr</abbr>
+        </li>
+        <li>
+            <em>Enfâse</em>
+        </li>
+        <li>
+            Comentários (Ctrl+U para ver)
+            <!-- Oi Victor -->
+        </li>
+        <li>
+            <a href="html.png" download>Download (Logo HTML)</a> 
+        </li>
+        <li>
+            Ir para o <a href="#">topo</a> e para o <a href="#final">final</a>
+        </li>
+        <li>
+            <dl>
+            Tags Dl, Dt e Dd:
+            <dt>
+                Título(Dt)
+            </dt>
+            <dd>
+                Descrição(Dd)
+            </dd>
+            </dl>
+             
+        </li>
+        <li>
+            <strong>Negrito</strong>
+        </li>
+        <li>
+            <aside>
+                <details>
+                    <summary>
+                        Sumário com mark e time (feito às <time datetime="22:00">10pm</time>) <mark> de exemplo:</mark>
+                </summary>
+                <p>
+                    Resposta (feito em <time datetime="PT1M">1 minuto</time>) <mark>de exemplo</mark> 
+                </p>
+                </details>
+            </aside>
+        </li>
+        <li>
+            Endereços:<address>Avenida Sá carneiro 132, 3⁰ Esq
+5300-252 Bragança</address>
+        </li>
+
+        <br>
+        <br>
+
+        <li>
+            <br>
+            <p>Br (quebra de linha)</p>
+            <br>
+        </li>
+        <li>
+            Hr (linha de divisão):</p>
+        </li>
+    </ul>
+
+    <hr>
+
+    <style>
+        #table-unica{
+            border-collapse: collapse;
+        }
+        #table-unica th, #table-unica td, #table-unica caption{
+            border: 1px solid #000000;
+            padding: 0.5 rem;
+        }
+    </style>
+
+    <br><br><br><br><br><br><br><br><br><br><br><br><br>
+    <section id="final">
+        <a href="#section-top"><img src="img/logotop.svg" alt="Logo To The Top"></a>
+        <hr>
+    </div>
+    </section>
+</body>
+<footer>
+    <div id="footer-img">
+    <a href="https://github.com/victorflx7" target=blank><img src="img/github.png" alt="Github Logo"></a>
+    <a href="https://www.youtube.com/@DaveGrayTeachesCode" target=blank><img src="img/ytb.png" alt="Youtube Logo"></a>
+    <a href="https://www.figma.com" target=blank><img src="img/figma.svg" alt="Figma Logo"></a>
+    </div>
+</footer>
+</html>
