@@ -55,9 +55,7 @@
         </ol>
         </div>
 
-        <div id="bloco">
-            
-        </div>
+        <div id="bloco"></div>   
 
         <br>
         <div id="u-list">
@@ -157,25 +155,29 @@
             </table>
             <br>
             <h1 id="forms">Formulários <img src="img/logoform.png" alt="Logo Form"></h1>
+            <br>
             <article id="contact">
-                <form method="get">
-                    <label for="id-1">Formulário (Genérico):</label>
-                    <input type="text" placeholder="Exemplo de placeholder">
+                <div id="formulario1">
                 </form>
                 <form method="get">
-                    <label for="id-2">Formulário (Senha):</label>
+                    <label for="id-2"><img src="password.png" alt="Password Icon" style="height: 30px; translate: 0px 6px;"> Senha:</label>
                     <input type="password" placeholder="Seu Segredo">
                 </form>
+                <br><br>
                 <form method="get">
-                    <label for="phone">Formulário (Telefone):</label>
+                    <label for="phone"><img src="telephone.webp" alt="Telephone Icon" style="height: 22px; translate: 0px 3px;"> Telefone:</label>
                     <input type="tel" name="phone" id="phone" placeholder="11-22222-3333" pattern="[0-9]{2}-[0,9]{5}-[0,9]{4}" required>
                 </form>
+                </div>
+                <div id="bloco2"></div>
+                <div id="formulario2">
                 <form method="get">
-                    <label for="decade">Formulário (Décadas):</label>
+                    <label for="decade"> <img src="date.png" alt="Decade Icon" style="height: 22px; translate: 0px 1px;"> Décadas:</label>
                     <input type="number" name="decade" id="decade" min="1900" max="2010" step="10" value="2006" required>
                 </form>
+                <br><br><br>
                 <form method="get">
-                    <label for="copa">Formulário (Copa do Mundo Favorita):</label>
+                    <label for="copa"><img src="ball.png" alt="Ball Icon" style="height: 22px; translate: 0px 2.4px;"> Copa do Mundo Favorita:</label>
                     <select name="copa" id="copa">
                         <option value="copa1">Copa 1994</option>
                         <option value="copa2">Copa 2006</option>
@@ -186,6 +188,7 @@
                         <option value="outra">Outra</option>
                     </select>
                 </form>
+                </div>
             </article>
             <ul>
         <br><br>
