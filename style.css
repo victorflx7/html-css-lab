@@ -236,21 +236,20 @@ text-align: center;
 @keyframes deslizarDaEsquerda {
   from {
     opacity: 0;
-    transform: translateX(-20px); /* Começa 30px deslocado para a esquerda e transparente */
+    transform: translateX(-20px);
   }
   to {
     opacity: 1;
-    transform: translateX(0);     /* Vai para a posição original e fica totalmente visível */
+    transform: translateX(0);
   }
 }
 
-/* 2. Aplicamos a animação nos dois blocos */
 #i-list, #u-list {
   animation: deslizarDaEsquerda 0.8s ease-out forwards;
 }
 hr {
   border: none;
-  border-top: 1px solid #d8d8d8; /* Cinza suave matching com as bordas dos cards */
-  width: 100%;                   /* Ocupa a largura total da janela */
-  margin: 40px 0 0 0;            /* Afasta dos cards sem criar barra horizontal */
+  border-top: 1px solid #d8d8d8;
+  width: 100%;                   
+  margin: 40px 0 0 0;            
 }
