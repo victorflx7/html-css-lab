@@ -15,7 +15,7 @@
     <div id="header">
     <img src="img/html.png" alt="HTML5 Logo" width="40" height="40">
     <h2>Coisas que aprendi com o canal Dave Gray</h2>
-    <h2><a href="img/pag.html">Sobre mim</a></h2>
+    <h2 id="about-me"><a href="img/pag.html">Sobre mim</a></h2>
     </div>
     <br>
 
@@ -158,24 +158,29 @@
             <br>
             <article id="contact">
                 <div id="formulario1">
+                <h3>Dados de acesso</h3>
                 </form>
                 <form method="get">
                     <label for="id-2"><img src="password.png" alt="Password Icon" style="height: 30px; translate: 0px 6px;"> Senha:</label>
-                    <input type="password" placeholder="Seu Segredo">
+                    <br>
+                    <input type="password" placeholder="Senha">
+                    
                 </form>
-                <br><br>
+                <br>
                 <form method="get">
                     <label for="phone"><img src="telephone.webp" alt="Telephone Icon" style="height: 22px; translate: 0px 3px;"> Telefone:</label>
-                    <input type="tel" name="phone" id="phone" placeholder="11-22222-3333" pattern="[0-9]{2}-[0,9]{5}-[0,9]{4}" required>
+                    <br>
+                    <input type="tel" name="phone" id="phone" placeholder="11-22222-3333" required>
                 </form>
                 </div>
-                <div id="bloco2"></div>
                 <div id="formulario2">
+                <h3>Preferências</h3>
                 <form method="get">
                     <label for="decade"> <img src="date.png" alt="Decade Icon" style="height: 22px; translate: 0px 1px;"> Décadas:</label>
+                    <br>
                     <input type="number" name="decade" id="decade" min="1900" max="2010" step="10" value="2006" required>
                 </form>
-                <br><br><br>
+                <br>
                 <form method="get">
                     <label for="copa"><img src="ball.png" alt="Ball Icon" style="height: 22px; translate: 0px 2.4px;"> Copa do Mundo Favorita:</label>
                     <select name="copa" id="copa">
@@ -190,85 +195,39 @@
                 </form>
                 </div>
             </article>
-            <ul>
         <br><br>
-        <li>
-            Código HTML impresso
-        </li>
-        <li>
-            Less than e Greater than
-        </li>
-        <li>
-            Ícone do site
-        </li>
-        <li>
-            <a href="pag.html">Âncora para outra página HTML</a>
-        </li>
-        <li>
-            <a href="https://www.myretrotvs.com/" target="_blank">Âncora para outro site com target blank (Esse site é muito bom)</a>
-        </li>
-        <li>
-            <abbr title="Abreviações">Abbr</abbr>
-        </li>
-        <li>
-            <em>Enfâse</em>
-        </li>
-        <li>
-            Comentários (Ctrl+U para ver)
-            <!-- Oi Victor -->
-        </li>
-        <li>
-            <a href="html.png" download>Download (Logo HTML)</a> 
-        </li>
-        <li>
-            Ir para o <a href="#">topo</a> e para o <a href="#final">final</a>
-        </li>
-        <li>
-            <dl>
-            Tags Dl, Dt e Dd:
-            <dt>
-                Título(Dt)
-            </dt>
-            <dd>
-                Descrição(Dd)
-            </dd>
-            </dl>
-             
-        </li>
-        <li>
-            <strong>Negrito</strong>
-        </li>
-        <li>
-            <aside>
-                <details>
-                    <summary>
-                        Sumário com mark e time (feito às <time datetime="22:00">10pm</time>) <mark> de exemplo:</mark>
-                </summary>
-                <p>
-                    Resposta (feito em <time datetime="PT1M">1 minuto</time>) <mark>de exemplo</mark> 
-                </p>
-                </details>
-            </aside>
-        </li>
-        <li>
-            Endereços:<address>Avenida Sá carneiro 132, 3⁰ Esq
-5300-252 Bragança</address>
-        </li>
+        <h1 id="download">Downloads</h1>
+        <main class="download-container">
+  
+  <div class="download-grid">
+    <a href="index.html" class="download-card" download="">
+      <span class="icon">📄</span>
+      <div class="info">
+        <strong>Arquivo HTML</strong>
+        <small>Clique para baixar (.html)</small>
+      </div>
+      <span class="btn">Baixar</span>
+    </a>
 
-        <br>
-        <br>
+    <a href="style.css" class="download-card" download>
+      <span class="icon">🎨</span>
+      <div class="info">
+        <strong>Arquivo CSS</strong>
+        <small>Clique para baixar (.css)</small>
+      </div>
+      <span class="btn">Baixar</span>
+    </a>
 
-        <li>
-            <br>
-            <p>Br (quebra de linha)</p>
-            <br>
-        </li>
-        <li>
-            Hr (linha de divisão):</p>
-        </li>
-    </ul>
-
-    <hr>
+    <a href="img/html.png" class="download-card" download>
+      <span class="icon">🖼️</span>
+      <div class="info">
+        <strong>Logo do Site</strong>
+        <small>Clique para baixar (.svg / .png)</small>
+      </div>
+      <span class="btn">Baixar</span>
+    </a>
+  </div>
+</main>
 
     <style>
         #table-unica{
@@ -283,10 +242,10 @@
     <br><br><br><br><br><br><br><br><br><br><br><br><br>
     <section id="final">
         <a href="#section-top"><img src="img/logotop.svg" alt="Logo To The Top"></a>
-        <hr>
     </div>
     </section>
 </body>
+<hr>
 <footer>
     <div id="footer-img">
     <a href="https://github.com/victorflx7" target=blank><img src="img/github.png" alt="Github Logo"></a>
